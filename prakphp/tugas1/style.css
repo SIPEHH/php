@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-gw{
+    background-color: #1f2937;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.navbar-gw .nav-img{
+    margin-left:30px ;
+}
+
+.navbar-gw .nav-img img{
+    width: 40px;
+    height: 40px;
+}
+
+.navbar-gw .navlink{
+    margin-left: 5px;
+    padding-left: 10px;
+}
+.navbar-gw .navlink a{
+    text-decoration: none;
+}
+.navbar-gw .navlink a{
+    text-decoration: none;
+}

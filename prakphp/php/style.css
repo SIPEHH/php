@@ -1,0 +1,186 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+
+.navbar-gw {
+  background-color: #1f2937;
+  height: 60px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 90px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.navbar-gw .nav-img img {
+  width: 40px;
+  height: 40px;
+}
+
+.navbar-gw .navlink {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: 15px;
+}
+
+.navbar-gw .navlink a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar-gw .navlink a:hover {
+  color: #60a5fa;
+}
+
+.navbar-gw .navlink a.active {
+  color: #9ca3af;
+}
+
+.container {
+  padding-top: 100px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* ===== Tombol ===== */
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-danger {
+  background-color: #dc2626;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #b91c1c;
+}
+
+.btn-success {
+  background-color: #16a34a;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #15803d;
+}
+
+
+.content-gw {
+  width: 750px;                  /* Lebih lebar dari sebelumnya */
+  margin: 120px 0 0 100px;       /* Geser ke kiri */
+  background-color: #ffffff;
+  padding: 40px 50px;
+  border-radius: 12px;
+
+}
+
+.content-gw h2 {
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 25px;
+}
+
+/* ===== Form Style ===== */
+.content-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.content-form label {
+  font-weight: 500;
+  color: #374151;
+}
+
+.content-form input[type="text"],
+.content-form input[type="number"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.content-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.4);
+}
+
+/* ===== Radio Group ===== */
+.radio-group {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.radio-group label {
+  font-weight: 500;
+  color: #374151;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ===== Tombol ===== */
+.btn-submit {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+  width: 150px;             /* Biar tombol gak full */
+}
+
+.btn-submit:hover {
+  background-color: #1d4ed8;
+}
+
+/* ===== Responsif ===== */
+@media (max-width: 900px) {
+  .content-gw {
+    width: 90%;
+    margin: 100px auto;
+    padding: 25px;
+  }
+}
